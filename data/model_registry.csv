@@ -1,0 +1,6 @@
+provider,model_id,interface,test_date,settings,system_context,status
+"OpenAI","","","","","","proposed_not_tested"
+"Anthropic","","","","","","proposed_not_tested"
+"Google","","","","","","proposed_not_tested"
+"xAI","","","","","","proposed_not_tested"
+"DeepSeek","","","","","","proposed_not_tested"
