@@ -1,24 +1,30 @@
 # Roadmap
 
 ## Milestone 1 — Foundation
+
 - [x] Define research mission and publication principles
 - [x] Draft the first evaluation protocol
 - [x] Create reusable templates
 - [x] Publish repository to GitHub
 
 ## Milestone 2 — Design & review
-- [ ] Draft 30 original, non-sensitive prompts
-- [ ] Create reference interpretations and acceptable variants
-- [ ] Seek external feedback on prompt wording and scoring rubric
+
+- [x] Draft 30 original, non-sensitive prompts (v0.1, December 3, 2026; v0.2 review draft, December 27, 2026)
+- [x] Create reference interpretations and acceptable variants
+- [x] Add paraphrase variants for a pre-selected subset, and literal control prompts
+- [ ] Seek external feedback on prompt wording and scoring rubric (at least two reviewers familiar with the relevant contexts)
 - [ ] Freeze protocol version before testing
 
 ## Milestone 3 — Evaluation
-- [ ] Select and document model versions
-- [ ] Collect outputs consistently
-- [ ] Independently score and reconcile ratings
-- [ ] Analyze category-level patterns and exceptions
+
+- [ ] Select and document exact model versions
+- [ ] Stage A: ceiling and sanity check on pilot-priority models
+- [ ] Stage B: collect outputs consistently under the frozen protocol
+- [ ] Independently score, measure reviewer agreement, and reconcile ratings
+- [ ] Analyze category-level patterns, paraphrase variation, control results, and exceptions
 
 ## Milestone 4 — Publication
+
 - [ ] Publish results with tables and limitations
 - [ ] Create an accessible one-page summary
-- [ ] Publish a separate research brief on business and product implications.
+- [ ] Publish a separate research brief on business and product implications

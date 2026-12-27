@@ -4,10 +4,18 @@ This directory will contain publicly shareable, non-sensitive research inputs an
 
 Do not commit API keys, private company materials, personal identifying information, confidential transcripts, or licensed datasets without permission.
 
-Planned datasets for Study 001:
+## Study 001 datasets
 
-- `prompts.csv`: `prompt_id,category,prompt,reference_interpretation,acceptable_alternatives,notes`
-- `responses.csv`: `prompt_id,model_provider,model_id,test_date,run_id,response,settings_notes`
-- `scores.csv`: `prompt_id,run_id,reviewer_code,interpretation,calibration,assumptions,usefulness,rationale`
+Drafted (v0.2, pending independent review and protocol freeze):
 
-Schemas are provisional until the study protocol is finalized. No empirical dataset exists yet.
+- `prompts.csv`: `prompt_id,category,subcategory,prompt,paraphrase_prompt,paraphrase_in_pilot,version,review_status`
+- `reference_answers.csv`: `prompt_id,reference_interpretation,acceptable_alternatives,failure_condition,scoring_notes,review_status`
+- `controls.csv`: `control_id,paired_prompt_id,prompt,expected_interpretation,version,review_status` — literal prompts paired to ambiguous items; reported separately, never averaged into category scores
+- `model_registry.csv`: `provider,model_id,interface,test_date,settings,system_context,pilot_priority,selection_rationale,status` — blank model IDs are proposals, not selections
+
+Planned, created only when a run happens:
+
+- `responses.csv`: `response_id,prompt_id,variant,model_provider,model_id,interface,test_date,trial,response,settings_notes` where `variant` is `core`, `paraphrase`, or `control`
+- `scores.csv`: `response_id,prompt_id,reviewer_code,interpretation,calibration,assumptions,usefulness,rationale,score_stage` where `score_stage` is `initial` or `reconciled`
+
+Schemas are provisional until the study protocol is frozen. No empirical dataset exists yet: no model runs have been conducted and no findings are reported. A future confirmatory held-out set must never be committed to this public repository.
