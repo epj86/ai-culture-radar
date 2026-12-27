@@ -1,10 +1,22 @@
 # AI & Culture Intelligence Radar
 
-**Independent applied AI research at the intersection of human behavior, culture, and emerging technology.**
+**Independent applied research at the intersection of culture, human behavior, and emerging technology.**
 
-**Research lead:** Errick Page  
-**Status:** Public research project · foundational framework, no empirical findings yet  
-**Focus:** AI adoption, cultural context, model evaluation, consumer trust, and business implications.
+Led by **Errick Page**, a social and creator strategy leader with 10+ years across global agencies, entertainment, and creator partnerships.
+
+This project documents, in public, how AI systems interpret cultural context — and what that means for the brands, creators, and audiences who rely on them. Each study publishes its protocol before testing, versions its datasets, separates verified observations from interpretation and hypothesis, and reports limitations alongside findings.
+
+**Status:** Public research project · Study 001 in design and review · no empirical findings published yet
+**Focus:** AI adoption, cultural context, model evaluation, consumer trust, and business implications
+**Last updated:** December 27, 2026
+
+## Current study
+
+**Study 001: Can AI models interpret cultural context without overgeneralizing?**
+
+A small, exploratory evaluation of how models handle context-dependent language, cultural references with multiple plausible interpretations, and prompts where clarification is more appropriate than a confident guess. The 30-prompt dataset (v0.1) is drafted; independent review and protocol freeze are in progress. No model runs or findings yet.
+
+Read the [research protocol](research/001-cultural-context-evaluation.md).
 
 ## Research question
 
@@ -12,9 +24,16 @@ How do emerging AI systems interpret cultural context, shape human behavior, and
 
 ## What this project does
 
-This repository provides a transparent, repeatable framework for monitoring AI developments and conducting small applied research studies. Each edition separates **verified observations**, **interpretations**, and **hypotheses that require testing**.
+This repository is a working research practice, not a collection of automated headlines. It provides a transparent, repeatable framework for monitoring AI developments and conducting small applied studies that translate evidence into clear, decision-useful research.
 
-This project is not a collection of automated headlines. It is intended to translate evidence into clear, decision-useful research.
+What you will find here, as each study progresses:
+
+- **Protocols published before testing** — research questions, hypotheses, methods, and limitations stated up front
+- **Versioned datasets** — original prompts with reference interpretations, acceptable alternatives, and failure conditions
+- **Evaluation design** — scoring rubrics, model registries, and blinded review procedures
+- **Research briefs** — findings, counterexamples, and business and product implications, with sources recorded
+
+Each edition separates **verified observations**, **interpretations**, and **hypotheses that require testing**.
 
 ## Research tracks
 
@@ -25,20 +44,12 @@ This project is not a collection of automated headlines. It is intended to trans
 
 ## Repository structure
 
-- [`research/001-cultural-context-evaluation.md`](research/001-cultural-context-evaluation.md) — first study proposal, including questions, measures, and limitations
+- [`research/001-cultural-context-evaluation.md`](research/001-cultural-context-evaluation.md) — first study protocol, including questions, measures, and limitations
+- [`docs/methodology.md`](docs/methodology.md) — research standards, evidence classifications, and confidence labels
+- [`docs/roadmap.md`](docs/roadmap.md) — staged project plan
+- [`data/README.md`](data/README.md) — data standards and privacy guidance
 - [`templates/research-brief.md`](templates/research-brief.md) — reusable research publication template
 - [`templates/source-log.csv`](templates/source-log.csv) — evidence and citation tracking template
-- [`data/README.md`](data/README.md) — data standards and privacy guidance
-- [`docs/methodology.md`](docs/methodology.md) — research standards and rating rubric
-- [`docs/roadmap.md`](docs/roadmap.md) — staged project plan
-
-## First study
-
-**Study 001: Can AI models interpret cultural context without overgeneralizing?**
-
-The initial study will compare model responses to a curated set of prompts containing contextual ambiguity, culture-specific references, and variation in audience. The study will examine interpretation accuracy, calibration, and handling of uncertainty. **No test results have been collected or published yet.**
-
-Read the [research protocol](research/001-cultural-context-evaluation.md).
 
 ## Research standards
 
@@ -53,9 +64,11 @@ Read the [research protocol](research/001-cultural-context-evaluation.md).
 
 Begin with [`docs/roadmap.md`](docs/roadmap.md), then use the research brief and source log templates for each new investigation. To propose a study or correction, open a GitHub Issue.
 
-## About
+## About the research lead
 
-Errick Page is a strategist focused on the relationship between technology, human behavior, and culture. This independent project develops a public, inspectable body of applied AI research.
+Errick Page studies how technology, culture, and consumer behavior shape each other. His work spans social and creator strategy for global brands and entertainment properties, and applied research on how AI systems read — and misread — the cultural signals those audiences send.
+
+New York City · [LinkedIn](https://linkedin.com/in/errickpage)
 
 ## License
 
