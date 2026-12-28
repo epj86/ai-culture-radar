@@ -37,6 +37,6 @@ Cautions recorded in the log include: do not assert a specific African origin fo
 ## What reviewers and the lead must still do
 
 1. Research lead: confirm and record how v0.1 was drafted, including any AI assistance, and replace the undocumented-authorship status.
-2. Independent reviewers: confirm or correct each reference interpretation, flag items measuring recall of documented slang rather than interpretation in context, and decide the fate of L02, L05, L06, and C06.
+2. Independent reviewers: confirm or correct each reference interpretation, flag items measuring recall of documented vernacular expressions rather than interpretation in context, and decide the fate of L02, L05, L06, and C06.
 3. Record consultation and consent where review or community input shapes an item.
 4. Freeze the dataset version only after the log and the prompts agree.
