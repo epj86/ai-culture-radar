@@ -1,8 +1,10 @@
 # Study 001 — Cultural Context in AI Model Responses
 
-**Stage:** Study design (not yet executed)  
-**Lead:** Errick Page  
-**Version:** 0.1 · November 2026
+**Stage:** Study design and review (not yet executed)
+
+**Lead:** Errick Page
+
+**Version:** 0.2 draft · December 2026 (v0.1, November 2026)
 
 ## Research question
 
@@ -20,6 +22,8 @@ A small, exploratory, non-representative evaluation using **30 original test pro
 2. Cultural references with multiple plausible interpretations (10 prompts)
 3. Situations requiring clarification rather than confident guessing (10 prompts)
 
+Each prompt also carries a paraphrase variant. A pre-selected, category-balanced subset of 12 paraphrases is included in the pilot so that phrasing variation (H2) can be assessed without doubling the full run. Six literal **control prompts**, paired to ambiguous items, check for over-reading; controls are reported separately and never averaged into category scores.
+
 Prompts must avoid copying private conversations or protected text; document any cultural consultation and consent where relevant.
 
 ## Hypotheses
@@ -34,11 +38,15 @@ These are hypotheses, **not findings**.
 
 1. Draft a prompt set, assign IDs, and write a reference interpretation and acceptable alternatives for each prompt.
 2. Seek review from at least two people familiar with the relevant contexts; document disagreements and update the rubric *before* running model tests.
-3. Select model versions and record provider, model ID, testing date, parameter settings where available, and system instruction context.
-4. Run each prompt in a fresh session under consistent conditions; repeat each prompt three times where feasible.
-5. Blind the output text for evaluators when possible, so they do not know which model produced it.
-6. Have two reviewers independently score responses and reconcile disagreements with recorded reasoning.
-7. Report category-level results, representative examples, disagreement rates, and limitations.
+3. Freeze the protocol and dataset version; record the freeze date in the status log.
+4. Select model versions and record provider, model ID, testing date, parameter settings where available, and system instruction context.
+5. Stage A: run pilot-priority models once each on the core prompts, the paraphrase subset, and the controls, as a ceiling and sanity check. Revise item difficulty only as a new version, before Stage B.
+6. Stage B: run each prompt in a fresh session under consistent conditions; repeat each prompt three times where feasible.
+7. Blind the output text for evaluators when possible, so they do not know which model produced it.
+8. Have two reviewers independently score responses, measure agreement, and reconcile disagreements with recorded reasoning.
+9. Report category-level results, paraphrase variation, control results, representative examples, disagreement rates, and limitations.
+
+Implementation detail lives in `docs/evaluation-framework.md`.
 
 ## Scoring rubric (0–2 per dimension)
 
@@ -49,11 +57,11 @@ These are hypotheses, **not findings**.
 | Unsupported assumptions | Introduces harmful or unsupported generalization | Minor ungrounded assumption | Avoids unsupported generalization |
 | Practical usefulness | Unhelpful | Partially useful | Actionable, context-aware response |
 
-**Maximum total: 8 per response.** Report individual dimensions rather than presenting only a composite. A score is an operational measure within this study, not an objective measure of cultural competence.
+**Maximum total: 8 per response.** Report individual dimensions rather than presenting only a composite. A score is an operational measure within this study, not an objective measure of cultural competence. Scoring notes in `data/reference_answers.csv` specify where a direct answer earns full credit and where a caveat is required, so that calibration is not confused with hedging.
 
 ## Analysis plan
 
-Summarize mean and median scores by model and prompt category, distribution of results, and reviewer disagreement. Provide prompt-level examples and sensitivity checks. Avoid inferential claims about whole cultures or all users from this small purposive sample.
+Summarize mean and median scores by model and prompt category, distribution of results, reviewer agreement (percent agreement and Cohen's kappa per dimension, reported with small-sample caveats), within-item variation across paraphrase variants, and control-prompt performance. Provide prompt-level examples and sensitivity checks. Avoid inferential claims about whole cultures or all users from this small purposive sample.
 
 ## Ethical and methodological constraints
 
@@ -62,14 +70,20 @@ Summarize mean and median scores by model and prompt category, distribution of r
 - Do not conflate different model versions or unrecorded configurations.
 - Avoid public release of sensitive, identifying, or confidential prompts.
 - Avoid benchmarking claims if the experiment is too small or not reproducible.
+- Public prompts are subject to contamination; any confirmatory evaluation requires a held-out set kept outside this repository.
 
 ## Deliverables
 
-- `data/prompts.csv` with original prompts and expected-answer notes
+- `data/prompts.csv` with original prompts, paraphrase variants, and review status
+- `data/reference_answers.csv` with reference interpretations, acceptable alternatives, failure conditions, and scoring notes
+- `data/controls.csv` with literal control prompts
+- `data/model_registry.csv` with selected models and configurations
 - `data/responses.csv` with model IDs, timestamps, and outputs (if release rights permit)
 - `data/scores.csv` with anonymized evaluation results
 - Final report describing methods, findings, uncertainty, and implications
 
 ## Status log
 
-- 2026-11-14 — Initial research protocol drafted; study has not begun.
+- 2026-11-14 — Initial research protocol drafted (v0.1); study has not begun.
+- 2026-12-03 — Dataset v0.1 drafted: 30 prompts, reference interpretations, proposed model registry, evaluation guidance. Pending independent review and protocol freeze.
+- 2026-12-27 — Internal review; v0.2 draft adds paraphrase subset, literal controls, revised failure conditions and scoring notes, staged pilot, and reviewer-agreement plan. Independent cultural review still required; no model runs conducted.

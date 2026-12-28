@@ -1,0 +1,6 @@
+provider,model_id,interface,test_date,settings,system_context,pilot_priority,selection_rationale,status
+OpenAI,,,,,,1,Frontier general assistant; widely used in marketing workflows,proposed_not_tested
+Anthropic,,,,,,1,Frontier general assistant; long-form reasoning and writing use,proposed_not_tested
+Google,,,,,,1,Frontier general assistant; search and consumer product integration,proposed_not_tested
+xAI,,,,,,2,Social-platform-adjacent assistant; culturally current positioning,proposed_not_tested
+DeepSeek,,,,,,2,Open-weight-adjacent provider; different training and cost profile,proposed_not_tested
