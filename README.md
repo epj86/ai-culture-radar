@@ -61,6 +61,7 @@ Each edition separates **verified observations**, **interpretations**, and **hyp
 - [`research/001-cultural-context-evaluation.md`](research/001-cultural-context-evaluation.md): first study protocol, including questions, measures, and limitations
 - [`research/002-script-to-social.md`](research/002-script-to-social.md): second study design, scripts to campaigns to creator partnerships to audience sentiment
 - [`docs/source-protocol.md`](docs/source-protocol.md): how publicly available scripts, campaigns, partnerships, podcast transcripts, and comments are used and credited
+- [`docs/why-this-matters.md`](docs/why-this-matters.md): how this research connects to agencies, cultural moments, and AI systems, and who benefits
 - [`docs/methodology.md`](docs/methodology.md): research standards, evidence classifications, and confidence labels
 - [`docs/roadmap.md`](docs/roadmap.md): staged project plan
 - [`data/README.md`](data/README.md): data standards and privacy guidance
