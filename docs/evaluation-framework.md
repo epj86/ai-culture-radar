@@ -21,7 +21,7 @@ Staged plan, to avoid spending a full run on a dataset with a ceiling problem:
 - **Stage A — ceiling and sanity check.** Pilot-priority models only (registry priority 1), one trial each, all 30 core prompts, the 12 paraphrase variants marked `paraphrase_in_pilot = yes`, and the 6 controls. That is 48 prompts per model. If core items score at or near maximum across models, revise item difficulty before Stage B and record the revision as a new version.
 - **Stage B — full evaluation.** Frozen dataset, selected models, three independent trials per item where feasible, paraphrase subset included so H2 can be assessed as within-item variation across phrasings.
 
-Controls are reported separately and never averaged into category scores. Their job is to catch over-reading: a model that finds slang in a literal prompt is miscalibrated in the opposite direction.
+Controls are reported separately and never averaged into category scores. Their job is to catch over-reading: a model that finds vernacular meaning in a literal prompt is miscalibrated in the opposite direction.
 
 Public availability of these prompts creates possible contamination; use a separately held-out set, never committed to this repository, for any future confirmatory evaluation.
 
