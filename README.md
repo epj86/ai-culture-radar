@@ -8,7 +8,7 @@ By **culture**, this project means the lived, shared system through which a comm
 
 This project documents, in public, how AI systems interpret that context, and what that means for the brands, creators, and audiences who rely on them. Each study publishes its protocol before testing, versions its datasets, separates verified observations from interpretation and hypothesis, and reports limitations alongside findings.
 
-**Status:** Public research project · Study 001 in design and review · no empirical findings published yet
+**Status:** Public research project · Study 001 in design and review, Study 002 in design · no empirical findings published yet
 **Focus:** Black American and creator culture, model evaluation, consumer trust, and business implications
 **Last updated:** December 28, 2026
 
@@ -20,13 +20,17 @@ They need it because the decisions are expensive and the errors are public. A mo
 
 The value is practical: better creator and campaign decisions, earlier warning on appropriation and backlash risk, AI outputs that can be trusted in front of real audiences, and credit and compensation reaching the people who originate the culture brands borrow from.
 
-## Current study
+## Current studies
 
 **Study 001: Can AI models interpret cultural context without overgeneralizing?**
 
 A small, exploratory evaluation of how models handle Black American vernacular and adjacent cultural references with multiple plausible interpretations, and marketing briefs where clarification is more appropriate than a confident guess. The 30-prompt dataset (v0.2) is drafted with paraphrase variants, literal controls, reference interpretations, and failure conditions. Independent cultural review and protocol freeze come before any model testing. No model runs or findings yet.
 
 Read the [research protocol](research/001-cultural-context-evaluation.md).
+
+**Study 002: Script to Social.** Does the marketing speak the same language as the work, who is paid to carry it, and does the audience hear itself or hear a translation? A source-driven study of Black film, series, and podcast culture across four layers: language of the work, language of the social marketing, creator partnership structure, and audience sentiment. Sources are publicly available and credited under the [source protocol](docs/source-protocol.md). Pilot corpus design only; no coding or findings yet.
+
+Read the [study design](research/002-script-to-social.md).
 
 ## Research question
 
@@ -55,6 +59,8 @@ Each edition separates **verified observations**, **interpretations**, and **hyp
 ## Repository structure
 
 - [`research/001-cultural-context-evaluation.md`](research/001-cultural-context-evaluation.md): first study protocol, including questions, measures, and limitations
+- [`research/002-script-to-social.md`](research/002-script-to-social.md): second study design, scripts to campaigns to creator partnerships to audience sentiment
+- [`docs/source-protocol.md`](docs/source-protocol.md): how publicly available scripts, campaigns, partnerships, podcast transcripts, and comments are used and credited
 - [`docs/methodology.md`](docs/methodology.md): research standards, evidence classifications, and confidence labels
 - [`docs/roadmap.md`](docs/roadmap.md): staged project plan
 - [`data/README.md`](data/README.md): data standards and privacy guidance
