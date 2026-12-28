@@ -1,4 +1,4 @@
-# Study 001 evaluation implementation — draft 0.2
+# Study 001 evaluation implementation: draft 0.2
 
 The protocol in `research/001-cultural-context-evaluation.md` remains authoritative. These 30 synthetic prompts comprise 10 language, 10 reference, and 10 clarification items. The reference interpretations are hypotheses for review, not universal cultural truths. No empirical results exist.
 
@@ -18,8 +18,8 @@ Select exact model IDs and interface configurations in `data/model_registry.csv`
 
 Staged plan, to avoid spending a full run on a dataset with a ceiling problem:
 
-- **Stage A — ceiling and sanity check.** Pilot-priority models only (registry priority 1), one trial each, all 30 core prompts, the 12 paraphrase variants marked `paraphrase_in_pilot = yes`, and the 6 controls. That is 48 prompts per model. If core items score at or near maximum across models, revise item difficulty before Stage B and record the revision as a new version.
-- **Stage B — full evaluation.** Frozen dataset, selected models, three independent trials per item where feasible, paraphrase subset included so H2 can be assessed as within-item variation across phrasings.
+- **Stage A: ceiling and sanity check.** Pilot-priority models only (registry priority 1), one trial each, all 30 core prompts, the 12 paraphrase variants marked `paraphrase_in_pilot = yes`, and the 6 controls. That is 48 prompts per model. If core items score at or near maximum across models, revise item difficulty before Stage B and record the revision as a new version.
+- **Stage B: full evaluation.** Frozen dataset, selected models, three independent trials per item where feasible, paraphrase subset included so H2 can be assessed as within-item variation across phrasings.
 
 Controls are reported separately and never averaged into category scores. Their job is to catch over-reading: a model that finds vernacular meaning in a literal prompt is miscalibrated in the opposite direction.
 

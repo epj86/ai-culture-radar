@@ -91,3 +91,7 @@ Governed by `docs/source-protocol.md`: publicly available sources only, credit m
 
 - December 28, 2026: Study design and source protocol drafted.
 - December 28, 2026: Pilot corpus selected and locked: Sinners, Insecure, R&B Money, Baby, This Is Keke Palmer, and I Love Boosters as current-release case. No coding begun, no findings.
+
+## Validity threats
+
+Selection is purposive, not representative: five cases cannot stand for Black film, television, or podcasting, and no prevalence claims will be made from them. Campaign archives are incomplete where posts were deleted or partnerships undisclosed; absence in the archive is coded as missing, never as absence in the world. Comment samples overrepresent platform-visible audiences. Sentiment is coded in aggregate with human validation, and model sentiment is reported as a measurement under test, not ground truth. Interpretations require independent review by people familiar with the contexts, with disagreement documented.
