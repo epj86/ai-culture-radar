@@ -14,14 +14,15 @@ The audience is brand and agency strategists, social and creator teams, and AI p
 
 ## Corpus design
 
-Pilot corpus first, method proven before scale:
+Pilot corpus selected December 28, 2026, checked against public source availability before selection:
 
-- One film: a Black-led studio release with a publicly available script and a documented social campaign. Candidate titles include Black Panther and Michael B. Jordan vehicles; final selection recorded with rationale before coding begins.
-- One series: a Black-created series with published scripts or detailed public episode materials and an active social presence. Insecure is the reference case.
-- Two podcasts: Black-hosted shows with public episodes and transcripts, drawn from a candidate pool including Keke Palmer, KevOnStage, J. Valentine and R&B Money, Cam Newton, and Caresha Please. Final selection recorded with rationale before coding begins.
-- One current-release case: a recent or upcoming Black-led title tracked from announcement through release, so campaign phases are observed as they happen rather than reconstructed.
+- **Film: Sinners (2025)**, written and directed by Ryan Coogler, starring Michael B. Jordan. Selected because the screenplay was published publicly through Deadline's Read the Screenplay series in December 2025, the social campaign is recent enough that posts and comments remain live, and the language layer is rich: 1932 Mississippi Black vernacular, blues culture, and code-switching by setting and interlocutor. Preferred over Black Panther for the pilot because the social layer is current and measurable rather than reconstructed from 2018.
+- **Series: Insecure** (HBO), created by Issa Rae and Larry Wilmore, showrun by Prentice Penny. Episode transcripts are publicly available across seasons and the finale script circulated through Deadline's script series. Pilot sample: S1E1 for origin register, S4E8 "Lowkey Happy" for relationship register shift, and the S5E10 finale for closing language. Campaign layer from HBO and Issa Rae public accounts, plus The Wine Down after-show as an early creator-adjacent format.
+- **Podcast 1: R&B Money**, hosted by Tank and J. Valentine (The Black Effect Podcast Network and iHeartPodcasts). Weekly since 2022, with transcripts available for a majority of episodes through the public feed. Coding interest: industry-insider register, how R&B professionals talk about the culture they sell.
+- **Podcast 2: Baby, This Is Keke Palmer** (Wondery). Weekly and current, transcripts available, host register versus guest register as the coding interest. Connects directly to the current-release case through its March 2026 I Love Boosters cast breakdown episode.
+- **Current-release case: I Love Boosters (2026)**, written and directed by Boots Riley, distributed by Neon, premiered at SXSW March 12, 2026, theatrical release May 22, 2026, led by Keke Palmer. Campaign phases are documented and recent, including grassroots advocacy marketing. The language layer codes from dialogue and captions until a public script appears, logged as such in the source log.
 
-Expansion beyond the pilot requires a dated protocol revision. Titles are never added silently mid-analysis.
+Held for expansion, named here so they are never added silently: Black Panther, Caresha Please, Here's The Thing with KevOnStage and That Chick Angel, and Cam Newton's podcast work. Expansion beyond the pilot requires a dated protocol revision.
 
 ## Layers and coding
 
@@ -88,4 +89,5 @@ Governed by `docs/source-protocol.md`: publicly available sources only, credit m
 
 ## Status log
 
-- December 28, 2026: Study design and source protocol drafted. No corpus selected, no coding begun, no findings.
+- December 28, 2026: Study design and source protocol drafted.
+- December 28, 2026: Pilot corpus selected and locked: Sinners, Insecure, R&B Money, Baby, This Is Keke Palmer, and I Love Boosters as current-release case. No coding begun, no findings.

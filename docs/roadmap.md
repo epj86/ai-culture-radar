@@ -33,7 +33,7 @@
 
 - [x] Draft source protocol for publicly available scripts, campaigns, creator partnerships, podcast transcripts, and comments (December 28, 2026)
 - [x] Draft study design: pilot corpus, four layers, hypotheses, coding and quality controls (December 28, 2026)
-- [ ] Select pilot corpus with recorded rationale: one film, one series, two podcasts, one current-release case
+- [x] Select pilot corpus with recorded rationale (December 28, 2026): Sinners, Insecure, R&B Money, Baby, This Is Keke Palmer, I Love Boosters
 - [ ] Version the codebook before pilot coding
 - [ ] Complete source log before analysis
 - [ ] Pilot coding with double-coded sample and reviewer agreement
