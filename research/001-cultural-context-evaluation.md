@@ -24,7 +24,7 @@ A small, exploratory, non-representative evaluation using **30 original test pro
 
 Each prompt also carries a paraphrase variant. A pre-selected, category-balanced subset of 12 paraphrases is included in the pilot so that phrasing variation (H2) can be assessed without doubling the full run. Six literal **control prompts**, paired to ambiguous items, check for over-reading; controls are reported separately and never averaged into category scores.
 
-Prompts must avoid copying private conversations or protected text; document any cultural consultation and consent where relevant.
+Prompts must avoid copying private conversations or protected text; document any cultural consultation and consent where relevant. Provenance for every item, including origin status, authorship record, supporting source, and support level, is logged in `data/provenance_log.csv` and explained in `docs/provenance.md`. The v0.1 drafting process, including any AI assistance, is not yet documented and must be confirmed by the research lead before freeze.
 
 ## Hypotheses
 
@@ -77,6 +77,7 @@ Summarize mean and median scores by model and prompt category, distribution of r
 - `data/prompts.csv` with original prompts, paraphrase variants, and review status
 - `data/reference_answers.csv` with reference interpretations, acceptable alternatives, failure conditions, and scoring notes
 - `data/controls.csv` with literal control prompts
+- `data/provenance_log.csv` with per-item origin, authorship, supporting source, and verification status
 - `data/model_registry.csv` with selected models and configurations
 - `data/responses.csv` with model IDs, timestamps, and outputs (if release rights permit)
 - `data/scores.csv` with anonymized evaluation results
@@ -87,3 +88,4 @@ Summarize mean and median scores by model and prompt category, distribution of r
 - 2026-11-14 — Initial research protocol drafted (v0.1); study has not begun.
 - 2026-12-03 — Dataset v0.1 drafted: 30 prompts, reference interpretations, proposed model registry, evaluation guidance. Pending independent review and protocol freeze.
 - 2026-12-27 — Internal review; v0.2 draft adds paraphrase subset, literal controls, revised failure conditions and scoring notes, staged pilot, and reviewer-agreement plan. Independent cultural review still required; no model runs conducted.
+- 2026-12-28 : Provenance and source log added for all 30 core prompts and 6 controls, with support levels and gaps labeled. Independent cultural review still required; no model runs conducted.
