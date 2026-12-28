@@ -1,6 +1,6 @@
-# AI & Culture Intelligence Radar
+# How AI Reads Black Culture
 
-**Independent applied research on how AI systems read Black American and creator culture.** Led by Errick Page, social and creator strategy leader.
+**Independent evaluation for brand, creator, and AI product teams: evidence for better casting, campaign, and model decisions, before misreading costs money and trust.** Led by Errick Page, social and creator strategy leader.
 
 Culture here is specific: the lived system through which a community signals meaning, in vernacular language and register, references, rituals, aesthetics, humor, and norms of belonging and criticism. The focus is Black American popular and creator culture, with adjacent Latino, Caribbean, queer ballroom, and youth internet cultures. Language means vernacular and register, including African American Vernacular English (AAVE), a rule-governed variety, not ephemeral vocabulary. Culture is not a demographic label. Meaning depends on context, and changes when context is removed.
 
