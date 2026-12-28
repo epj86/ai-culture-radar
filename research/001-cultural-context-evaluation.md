@@ -1,4 +1,4 @@
-# Study 001 — Cultural Context in AI Model Responses
+# Study 001: Cultural Context in AI Model Responses
 
 **Stage:** Study design and review (not yet executed)
 
@@ -85,7 +85,15 @@ Summarize mean and median scores by model and prompt category, distribution of r
 
 ## Status log
 
-- 2026-11-14 — Initial research protocol drafted (v0.1); study has not begun.
-- 2026-12-03 — Dataset v0.1 drafted: 30 prompts, reference interpretations, proposed model registry, evaluation guidance. Pending independent review and protocol freeze.
-- 2026-12-27 — Internal review; v0.2 draft adds paraphrase subset, literal controls, revised failure conditions and scoring notes, staged pilot, and reviewer-agreement plan. Independent cultural review still required; no model runs conducted.
+- 2026-11-14: Initial research protocol drafted (v0.1); study has not begun.
+- 2026-12-03: Dataset v0.1 drafted: 30 prompts, reference interpretations, proposed model registry, evaluation guidance. Pending independent review and protocol freeze.
+- 2026-12-27: Internal review; v0.2 draft adds paraphrase subset, literal controls, revised failure conditions and scoring notes, staged pilot, and reviewer-agreement plan. Independent cultural review still required; no model runs conducted.
 - 2026-12-28 : Provenance and source log added for all 30 core prompts and 6 controls, with support levels and gaps labeled. Independent cultural review still required; no model runs conducted.
+
+## Construct validity and related work
+
+This study measures interpretation under ambiguity, calibration, avoidance of unsupported assumptions, and practical usefulness in brief-like prompts. It does not measure cultural competence, AAVE grammatical proficiency, or general model quality, and scores must not be reported as such. Language items test lexical vernacular and register in context; they are not a dialect grammar benchmark.
+
+Related work establishes the problem, not the answer. VALUE (Ziems et al., 2022) operationalized AAVE grammatical features for dialect disparity testing. Sap et al. (2019) showed annotator bias inflates toxicity labels for African American English. Hofmann et al. (2024) demonstrated covert dialect prejudice in model decisions. Study 001 differs in unit and use: short, decision-shaped prompts scored by human reviewers against reference interpretations, designed for brand, creator, and product decisions rather than leaderboard ranking.
+
+Threats to validity: small sample, public-prompt contamination, reviewer positionality, ceiling effects on documented expressions, and reference answers that encode one reading where communities disagree. Mitigations are paraphrase variants, literal controls reported separately, disagreement preserved rather than forced to consensus, a held-out confirmatory set kept out of this repository, and claims limited to the tested prompts, models, and settings.

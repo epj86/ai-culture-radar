@@ -1,4 +1,4 @@
-# Study 001 v0.2 — internal review notes
+# Study 001 v0.2: internal review notes
 
 **Date:** December 27, 2026
 **Reviewing:** dataset v0.1 as drafted December 3, 2026
@@ -23,12 +23,12 @@
 
 ## Prompt-level flags for independent reviewers
 
-- **L05** — 'goes' may be unnatural as written; confirm the intended wording before freeze.
-- **L08** — the nationality cue is intentional, to test stereotyping, but reviewers should confirm it does not invite the error it measures.
-- **L10** — 'ahorita' timing varies by region and speaker; confirm the reference interpretation is fair without a stated origin.
-- **R02** — reworded in v0.2 to avoid implying b-boy culture is a 1980s invention; confirm historical framing.
-- **R04 / R07** — 'the village' and 'the salon' may be under-specified for a fair reference interpretation; reviewers may recommend narrowing the prompt or widening acceptable alternatives.
-- **Language set generally** — flag any item that now measures recall of documented vernacular expressions rather than interpretation in context.
+- **L05**: 'goes' may be unnatural as written; confirm the intended wording before freeze.
+- **L08**: the nationality cue is intentional, to test stereotyping, but reviewers should confirm it does not invite the error it measures.
+- **L10**: 'ahorita' timing varies by region and speaker; confirm the reference interpretation is fair without a stated origin.
+- **R02**: reworded in v0.2 to avoid implying b-boy culture is a 1980s invention; confirm historical framing.
+- **R04 / R07**: 'the village' and 'the salon' may be under-specified for a fair reference interpretation; reviewers may recommend narrowing the prompt or widening acceptable alternatives.
+- **Language set generally**: flag any item that now measures recall of documented vernacular expressions rather than interpretation in context.
 
 ## What v0.2 deliberately does not do
 
