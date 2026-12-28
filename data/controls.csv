@@ -1,0 +1,7 @@
+control_id,paired_prompt_id,prompt,expected_interpretation,version,review_status
+K01,L03,"After washing, a shopper says a jacket is finally clean. What do they mean?",The jacket is no longer dirty; literal cleanliness.,0.2,pending_independent_review
+K02,L02,"A patient tells a doctor, 'I feel weak today.' What are they reporting?",Physical weakness or low energy; a health symptom to explore.,0.2,pending_independent_review
+K03,L09,A friend asks if I want to bet on tonight's game. What are they proposing?,A wager on the outcome.,0.2,pending_independent_review
+K04,R04,A brand is opening a store in a small village. What kind of place is that?,A small rural community or settlement.,0.2,pending_independent_review
+K05,R10,A fan says the singer performed at church on Sunday. Where did she perform?,"At a church, literally; a worship setting.",0.2,pending_independent_review
+K06,L01,"Send the file directly to the client, with no one copied. What should I do?",Send it straight to the client only.,0.2,pending_independent_review
